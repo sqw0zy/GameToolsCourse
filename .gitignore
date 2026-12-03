@@ -110,3 +110,5 @@ InitTestScene*.unity*
 
 
 /TestResults/
+/PerformanceCaptures/
+/ProfilerCaptures/

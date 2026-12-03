@@ -1363,7 +1363,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 1}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -10.000061, y: -50.578796}
+  m_AnchoredPosition: {x: -10.000122, y: -50.578796}
   m_SizeDelta: {x: 443.21997, y: 60}
   m_Pivot: {x: 1, y: 1}
 --- !u!114 &206793524
@@ -3125,7 +3125,7 @@ PrefabInstance:
       objectReference: {fileID: 684698437}
     - target: {fileID: 163760932894235191, guid: 144449e0f78cf15428b1da3edd23445e, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -9.7
+      value: 2.6
       objectReference: {fileID: 0}
     - target: {fileID: 163760932894235191, guid: 144449e0f78cf15428b1da3edd23445e, type: 3}
       propertyPath: m_LocalPosition.y
@@ -3133,7 +3133,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 163760932894235191, guid: 144449e0f78cf15428b1da3edd23445e, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 0.6
+      value: -0.2
       objectReference: {fileID: 0}
     - target: {fileID: 163760932894235191, guid: 144449e0f78cf15428b1da3edd23445e, type: 3}
       propertyPath: m_LocalRotation.w
