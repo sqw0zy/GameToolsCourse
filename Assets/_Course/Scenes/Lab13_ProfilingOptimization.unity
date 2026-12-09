@@ -4272,6 +4272,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 680241425}
     m_Modifications:
     - target: {fileID: -4720422444820832594, guid: 99602737a511fc04c94bc8c105df87a3, type: 3}
+      propertyPath: session
+      value: 
+      objectReference: {fileID: 1046382968}
+    - target: {fileID: -4720422444820832594, guid: 99602737a511fc04c94bc8c105df87a3, type: 3}
       propertyPath: definition
       value: 
       objectReference: {fileID: 11400000, guid: c9764e3c5fdf299419f1983d356cac98, type: 2}
@@ -5107,6 +5111,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 680241425}
     m_Modifications:
+    - target: {fileID: -4720422444820832594, guid: 99602737a511fc04c94bc8c105df87a3, type: 3}
+      propertyPath: session
+      value: 
+      objectReference: {fileID: 1046382968}
     - target: {fileID: 4423342862005731278, guid: 99602737a511fc04c94bc8c105df87a3, type: 3}
       propertyPath: m_Name
       value: CollectibleNew (2)
@@ -7730,6 +7738,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 680241425}
     m_Modifications:
+    - target: {fileID: -4720422444820832594, guid: 99602737a511fc04c94bc8c105df87a3, type: 3}
+      propertyPath: session
+      value: 
+      objectReference: {fileID: 1046382968}
     - target: {fileID: -4720422444820832594, guid: 99602737a511fc04c94bc8c105df87a3, type: 3}
       propertyPath: definition
       value: 

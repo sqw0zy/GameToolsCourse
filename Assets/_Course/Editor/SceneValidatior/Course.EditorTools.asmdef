@@ -1,0 +1,7 @@
+{
+  "name": "Course.EditorTools",
+  "rootNamespace": "Course.EditorTools",
+  "references": [],
+  "includePlatforms": ["Editor"],
+  "autoReferenced": true
+}

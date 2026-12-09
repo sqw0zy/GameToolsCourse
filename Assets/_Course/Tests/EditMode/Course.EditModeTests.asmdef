@@ -1,6 +1,6 @@
 {
     "name": "Course.EditModeTests",
-    "references": ["Course.Gameplay"],
+    "references": ["Course.Gameplay", "Course.EditorTools"],
     "includePlatforms": ["Editor"],
     "optionalUnityReferences": ["TestAssemblies"]
 }
