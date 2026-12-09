@@ -112,3 +112,6 @@ InitTestScene*.unity*
 /TestResults/
 /PerformanceCaptures/
 /ProfilerCaptures/
+/Releases/
+/Builds/
+/BuildLogs/
